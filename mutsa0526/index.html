@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OP.GG 클론</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+<nav>
+    <a class="logo" href="index.html">OP<span>.GG</span></a>
+    <div class="nav-menu">
+    <a href="index.html" class="active">홈</a>
+    <a href="champions.html">챔피언</a>
+    <div id="loginStatus"></div>
+    </div>
+</nav>
+
+<section class="hero">
+    <h1>OP<span>.GG</span></h1>
+    <p>소환사명을 검색하세요</p>
+
+    <div class="search-wrap">
+    <input id="searchInput" class="input" type="text" placeholder="소환사명 #KR1" autocomplete="off" />
+    <button class="btn btn-gold" id="searchBtn">검색</button>
+
+    <div id="recentBox" class="hidden">
+        <div class="recent-header">
+        <span>최근 검색</span>
+        <button id="clearAllBtn">전체 삭제</button>
+        </div>
+        <ul id="recentList"></ul>
+    </div>
+    </div>
+</section>
+
+<script src="main.js"></script>
+</body>
+</html>
